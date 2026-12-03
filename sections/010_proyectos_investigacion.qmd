@@ -27,8 +27,12 @@
     Programa de Investigación en Cambio Climático, UNAM. 2020.
 
 
-5.  *Desarrollo e implementación del monitoreo térmico, energético de edificaciones educativas* 
+5.  *Desarrollo e implementación del monitoreo térmico, energético de edificaciones educativas*
     PAPIIT IT103023, aprobado con calificación de Bueno.
+
+1.  *Asistente basado en IA para edificaciones energía cero.* Programa de
+    Apoyo a Proyectos para Innovar y Mejorar la Educación (PAPIME),
+    proyecto PE108826. Convocatoria 2026.
 
 ### Participante
 
