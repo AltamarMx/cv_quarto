@@ -69,6 +69,16 @@
     "Conocernos para colaborar: Investigación, retos y oportunidades", Instituto de Energías Renovables, UNAM.
     Temixco, Morelos, 2 y 3 de junio de 2026.
 
+1. Del vibe coding a la ciencia reproducible: Markdown, Quarto y pruebas para una
+    investigación transparente. Webinar de la serie Renovando Talentos en Energías
+    Renovables, Unidad de Educación Continua, Instituto de Energías Renovables, UNAM.
+    Modalidad virtual. 15 de octubre de 2026.
+
+1. Del vibe coding a la ciencia de datos reproducible: Niveles de uso de IA, Markdown,
+    Quarto y pruebas para un gobierno de datos auditable. Webinar de la serie Renovando
+    Talentos en Energías Renovables, Unidad de Educación Continua, Instituto de Energías
+    Renovables, UNAM. Modalidad virtual. 23 de noviembre de 2026.
+
 
 
 
@@ -174,13 +184,4 @@ inteligente y agentes. XIII Congreso Nacional de Estudiantes de Energías Renova
 (CNEER) 2026, Instituto de Energías Renovables, UNAM, Temixco, Morelos.
 6 al 8 de octubre de 2026.
 
-Del vibe coding a la ciencia reproducible: Markdown, Quarto y pruebas para una
-investigación transparente. Webinar de la serie Renovando Talentos en Energías
-Renovables, Unidad de Educación Continua, Instituto de Energías Renovables, UNAM.
-Modalidad virtual. 15 de octubre de 2026.
-
-Del vibe coding a la ciencia de datos reproducible: Niveles de uso de IA, Markdown,
-Quarto y pruebas para un gobierno de datos auditable. Webinar de la serie Renovando
-Talentos en Energías Renovables, Unidad de Educación Continua, Instituto de Energías
-Renovables, UNAM. Modalidad virtual. 23 de noviembre de 2026.
 </div>
