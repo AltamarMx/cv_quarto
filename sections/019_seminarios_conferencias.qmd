@@ -173,4 +173,9 @@ Tendencias de la IA en la gestión energética de edificios: gemelos digitales, 
 inteligente y agentes. XIII Congreso Nacional de Estudiantes de Energías Renovables
 (CNEER) 2026, Instituto de Energías Renovables, UNAM, Temixco, Morelos.
 6 al 8 de octubre de 2026.
+
+Del vibe coding a la ciencia reproducible: Markdown, Quarto y pruebas para una
+investigación transparente. Webinar de la serie Renovando Talentos en Energías
+Renovables, Unidad de Educación Continua, Instituto de Energías Renovables, UNAM.
+Modalidad virtual. 15 de octubre de 2026.
 </div>
